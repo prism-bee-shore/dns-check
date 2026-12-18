@@ -1,0 +1,7 @@
+# local ignores - prism-bee-shore
+.obsidian/workspace.json
+.DS_Store
+.vscode/
+tmp/
+build/
+.env.*.local
